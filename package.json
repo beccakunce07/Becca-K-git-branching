@@ -7,3 +7,14 @@
         "start": "node src/index.js"
     }  
 }
+
+//this is my edits in this. 
+
+
+// 1. Fork and clone the repository
+// 2. Make a commit to Main.
+// 3. Adjust the “graph” view in VS Code.
+// 4. Create a new branch.
+// 5. Make changes to commit to the new branch.
+// 6. Merge your new branch into Main.
+// 7. Push your changes to GitHub.
